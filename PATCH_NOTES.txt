@@ -1,0 +1,38 @@
+BOXMATES 1.0: NEW NEIGHBOURS
+
+⠀  ⠀⣠⠶⠾⠟⠃⠀⠀⠀⠀⠀⠀⠈⠙⠳⣆
+    ⣤ ⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⢠ ⣶⣶
+⠘⠁ ⢶⢾⣯⣍⡁⠀⠀⠀⠀  ⢰ ⣨⣿⢸⠄
+⣠⢾ ⣾⣿⣿⣷⠀⠀⠀⠀     ⢠ ⣿⡿⡎
+⠃⢹ ⢿⣿⡟⣹⠀⠀⠀     ⠀⠘ ⣉⣑⠁
+  ⠀⠙ ⣤⠔⠋
+
+The girls have company. Toybox Closet and BROBOX now live next door to each other, behind one front page.
+
+New
+- Boxmates, the new main menu: two boxes drop out of the sky, flop open and everybody pops out. Pick one to go in, and tap All boxes to come back
+- BROBOX, the whole boy version: 1,147 pieces, a graffiti alley, his own opening and 15 minutes of his own music
+- Toybox Closet has 1,489 pieces, up from about 500
+- 617 moodboard clothes in more than 60 styles, with 124 realistic outfits (search "realistic") and six real band shirts
+- Search everything: a name, a shelf, a style or "new"
+- Locks: keep her face and hair, and let Surprise me change the rest
+- Upload your own pictures to a blank T-shirt, hoodie or cap, or as a background
+- 23 backgrounds, and a photo booth frame for photos and videos
+- Many more eyes, mouths, eyebrows, blushes, skins, tattoos and hairstyles, with dyes in more than one color
+- Surprise me builds matching outfits from many more themes
+
+Better
+- No more egg heads: a round skull, a soft forehead and full cheeks, from every side
+- Original Milady and Remilio traits and Remilia shop pieces were remade to match the real ones closely
+- The square around the mouth and the pale box over the eyes are gone
+- Caps, tank tops, collars, jackets, backpack straps and necklaces sit right
+- Phones: much more room for the closet
+- One quick turn gets a doll dizzy, and a tap snaps her out of it
+
+
+VERSION 0: THE FIRST TOYBOX (the Netlify page)
+
+- Toybox Closet on its own, for the girls
+- More than 500 pieces, 12 dyes, faces, tattoos and 135 moves
+- Save dolls for games, VTubing, 3D printing or as pictures
+- Six songs, off until you want them
