@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><base href="../../"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#86d6c6"><meta name="description" content="Three boxes that live on one street: dress up the girls, dress up the boys, or build a Bonkler."><title>Boxmates</title>
+<style>
+:root{color-scheme:light;--sky:#86d6c6;--rug:#3f8f7d;--road:#54606b;--line:#fff1d6;--ink:#33141a;--red:#e23b2e;--deep:#b52a21;--cream:#fff1d6;--butter:#ffd23f;--card:#c99760;--cardd:#a87642;--cardl:#dcb17c;--orange:#ff8a1f}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--sky);color:var(--ink);font:17px/1.4 "Arial Rounded MT Bold",ui-rounded,"SF Pro Rounded",Nunito,"Trebuchet MS",sans-serif;overflow:hidden}
+#home{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;overflow:hidden}
+#rug{position:absolute;inset:auto 0 0;width:100%;height:36%}
+header{position:relative;margin:auto;text-align:center;padding:max(14px,env(safe-area-inset-top)) 16px 0;transition:opacity .35s}
+h1{font:400 clamp(52px,12.5vh,132px)/1 "Cooper Black","Arial Rounded MT Bold",ui-rounded,"Trebuchet MS",sans-serif;letter-spacing:-.02em}
+header p{margin-top:6px;font-size:clamp(17px,2.4vh,22px)}
+#street{--b:min(31.6vw,calc((100dvh - 165px)*1.2));position:relative;flex:none;display:flex;align-items:flex-end;justify-content:center;gap:1vw;padding-bottom:3.5vh;transition:transform .75s cubic-bezier(.6,0,.25,1)}
+.box{position:relative;width:var(--b);aspect-ratio:800/664;border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:opacity .3s}
+.box>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.lid{transform-box:fill-box;transform-origin:50% 100%;transition:transform .3s}
+.box:hover .lid,.box:focus-visible .lid{transform:scaleY(1.22)}
+.box:focus-visible{outline:4px solid var(--ink);outline-offset:6px;border-radius:12px}
+.doll{position:absolute;background-repeat:no-repeat;transform:translate(-50%,0)}
+.say{position:absolute;transform:translate(-50%,-100%);background:#fff;border-radius:14px;padding:5px 11px;font-size:clamp(13px,calc(var(--b)*.026),18px);line-height:1.2;white-space:nowrap;opacity:0;transition:opacity .2s;pointer-events:none}
+.say.on{opacity:1}
+.say:after{content:"";position:absolute;left:50%;top:99%;border:7px solid transparent;border-top-color:#fff;border-bottom:0;margin-left:-7px}
+#wire{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;transition:opacity .2s}
+#in{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+#in b{font:400 40px/1.1 "Cooper Black","Arial Rounded MT Bold",ui-rounded,sans-serif}
+body.girls #in{background:var(--sky)}body.boys #in{background:#2a1a17;color:#f3efe2}body.boys #in b{font:700 26px/1.2 Bahnschrift,"Arial Narrow",sans-serif}
+body.bonk #in{background:#ffcc17;color:#1d1812}body.bonk #in b{font:400 46px/1.05 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;text-transform:uppercase}
+body.now *{transition:none!important}h1 span{display:inline-block}.shut{visibility:hidden;transform-box:fill-box;transform-origin:50% 100%}.lip{transform-box:fill-box;transform-origin:50% 0}body.opening .say{opacity:0}
+body.go header,body.go #wire,body.go .say{opacity:0}
+body.go .box{opacity:0}body.girls.go #girls,body.boys.go #boys,body.bonk.go #bonk{opacity:1}
+body.there #in{opacity:1;visibility:visible}
+@media(max-aspect-ratio:1/1){
+ #street{--b:min(94vw,calc((100dvh - 118px)*.395));flex-direction:column;align-items:center;justify-content:flex-end;gap:0;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+ h1{font-size:clamp(40px,min(17vw,9.5vh),88px)}#rug{height:58%}}
+@media(prefers-reduced-motion:reduce){#street,.lid,.box{transition:none}}
+
+/* inside a post: two boxes on top, one below, and whoever talks is in front */
+.box:has(.say.on){z-index:2}
+@media(max-aspect-ratio:1.35){#street{--b:min(48vw,calc((100dvh - 96px)*.6));flex-direction:row;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:0 1vw;padding-bottom:8px}h1{font-size:clamp(32px,10.5vw,64px)}header{padding-top:6px}header p{margin-top:0;font-size:clamp(13px,3.2vw,17px)}#rug{height:52%}}
+</style></head><body>
+<div id="home">
+ <svg id="rug" viewBox="0 0 1600 360" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40Q800-10 1600 40V360H0Z" fill="#3f8f7d"/><path d="M0 218Q800 168 1600 218V330Q800 280 0 330Z" fill="#54606b"/><path d="M0 274Q800 224 1600 274" fill="none" stroke="#fff1d6" stroke-width="7" stroke-dasharray="60 44"/></svg>
+ <header><h1 aria-label="Boxmates"><span aria-hidden="true">B</span><span aria-hidden="true">o</span><span aria-hidden="true">x</span><span aria-hidden="true">m</span><span aria-hidden="true">a</span><span aria-hidden="true">t</span><span aria-hidden="true">e</span><span aria-hidden="true">s</span></h1><p>Three boxes, one street. Pick one</p></header>
+ <div id="street">
+  <button class="box" id="girls" aria-label="Open Toybox Closet and dress up the girls">
+   <svg viewBox="0 0 800 664" aria-hidden="true">
+    <defs><pattern id="wp" width="54" height="54" patternUnits="userSpaceOnUse"><path fill="#9fe0d3" d="M14 21c-5-4-9-7-9-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4-4 7-9 11zM41 48c-5-4-9-7-9-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 4-4 7-9 11z"/></pattern></defs>
+    <ellipse cx="410" cy="612" rx="430" ry="42" fill="#2f7061" class="shade"/>
+    <path d="M40 110 4 84V604L40 580Z" fill="#b52a21"/><path d="M760 110 796 84V604L760 580Z" fill="#b52a21"/>
+    <path d="M40 110H760V580H40Z" fill="#7fcfbf"/>
+    <path d="M130 170H670V470H130Z" fill="#86d6c6"/><path d="M130 170H670V470H130Z" fill="url(#wp)"/>
+    <path d="M40 110 130 170V470L40 580Z" fill="#6dbdad"/><path d="M760 110 670 170V470L760 580Z" fill="#78c9b9"/><path d="M40 110H760L670 170H130Z" fill="#5fae9f"/>
+    <path d="M130 470H670L760 580H40Z" fill="#f3d9b0"/><ellipse cx="400" cy="530" rx="262" ry="37" fill="#ffb3c0"/><ellipse cx="400" cy="530" rx="222" ry="27" fill="#ffd0d8"/>
+    <g transform="translate(0 -34) translate(400 0) scale(1.35 1) translate(-400 0)"><path d="M285 196V214M515 196V214" stroke="#fff1d6" stroke-width="5"/><path d="M262 216H538" stroke="#fff1d6" stroke-width="8" stroke-linecap="round"/>
+    <g stroke-linejoin="round" stroke-width="5"><path d="m292 220 14 0 8 26-6 20 22 52H268l22-52-6-20Z" fill="#ffd23f" stroke="#ffd23f"/><path d="m352 220h26l18 22-12 12-6-6v52h-26v-52l-6 6-12-12Z" fill="#e23b2e" stroke="#e23b2e"/><path d="m424 220 14 0 8 26-6 20 20 44h-58l22-44-6-20Z" fill="#b58be0" stroke="#b58be0"/><path d="m484 220h26l18 22-12 12-6-6v46h-26v-46l-6 6-12-12Z" fill="#fff1d6" stroke="#fff1d6"/></g></g>
+    <path d="M40 110H760V580H40Z" fill="none" stroke="#e23b2e" stroke-width="13" stroke-linejoin="round"/>
+    <g class="lid"><path d="M36 106H764L794 14H6Z" fill="#e23b2e"/><path d="M6 14H794L791 23H9Z" fill="#f2685c"/><text x="400" y="82" text-anchor="middle" font-family="Cooper Black,Arial Rounded MT Bold,ui-rounded,sans-serif" font-size="60" fill="#fff1d6">Toybox Closet</text></g>
+    <g class="shut"><path d="M36 106H764V584H36Z" fill="#e23b2e"/><path d="M36 106H764V122H36Z" fill="#f2685c"/><path d="m400 210 41 88 96 11-71 65 19 95-85-47-85 47 19-95-71-65 96-11Z" fill="#fff1d6" stroke="#fff1d6" stroke-width="16" stroke-linejoin="round"/></g>
+    <g class="lip"><path d="M36 584H764L798 656H2Z" fill="#e23b2e"/><path d="M2 656H798V664H2Z" fill="#b52a21"/><rect x="262" y="595" width="276" height="50" rx="25" fill="#ffd23f"/><text x="400" y="629" text-anchor="middle" font-family="Arial Rounded MT Bold,ui-rounded,Trebuchet MS,sans-serif" font-size="27" fill="#33141a">Dress up the girls</text></g>
+   </svg></button>
+  <button class="box" id="boys" aria-label="Open BROBOX and dress up the boys">
+   <svg viewBox="0 0 800 664" aria-hidden="true">
+    <defs><clipPath id="bw"><path d="M130 170H670V470H130Z"/></clipPath></defs>
+    <ellipse cx="390" cy="612" rx="430" ry="42" fill="#2f7061" class="shade"/>
+    <path d="M40 110 4 84V604L40 580Z" fill="#a87642"/><path d="M760 110 796 84V604L760 580Z" fill="#a87642"/>
+    <path d="M40 110H760V580H40Z" fill="#3a1f1a"/>
+    <image href="pictures/wall.webp" x="130" y="120" width="540" height="350" preserveAspectRatio="xMidYMid slice" clip-path="url(#bw)"/>
+    <path d="M40 110 130 170V470L40 580Z" fill="#5b2418"/><path d="M760 110 670 170V470L760 580Z" fill="#6d2c1c"/><path d="M40 110H760L670 170H130Z" fill="#2b1613"/>
+    <path d="M130 470H670L760 580H40Z" fill="#4a4344"/><path d="M215 492H585L640 566H160Z" fill="#28604a"/><path d="M228 498H572L614 558H186Z" fill="none" stroke="#ddd4be" stroke-width="4"/>
+    <path d="M40 110H760V580H40Z" fill="none" stroke="#c99760" stroke-width="13" stroke-linejoin="round"/>
+    <g class="lid"><path d="M36 106H764L794 14H6Z" fill="#c99760"/><path d="M6 14H794L791 23H9Z" fill="#dcb17c"/><path d="M352 14H448L444 106H356Z" fill="#b98550"/><image href="pictures/logo.webp" x="250" y="-2" width="300" height="118" preserveAspectRatio="xMidYMid meet"/></g>
+    <g class="shut"><path d="M36 106H764V584H36Z" fill="#c99760"/><path d="M352 106H448V584H352Z" fill="#b98550"/><path d="M36 106H764V122H36Z" fill="#dcb17c"/><path d="M150 480V400M120 430l30-32 30 32M240 480V400M210 430l30-32 30 32M110 500H280" fill="none" stroke="#5b2418" stroke-width="13"/><image href="pictures/logo.webp" x="200" y="190" width="400" height="190"/></g>
+    <g class="lip"><path d="M36 584H764L798 656H2Z" fill="#c99760"/><path d="M2 656H798V664H2Z" fill="#a87642"/><path d="m258 597 283-3 5 50-291 3Z" fill="#17130f"/><text x="400" y="630" text-anchor="middle" font-family="Bahnschrift,Arial Narrow,Roboto Condensed,sans-serif" font-weight="700" font-size="29" fill="#ddd4be">Dress up the boys</text></g>
+   </svg></button>
+  <button class="box" id="bonk" aria-label="Open BONKBOX and build a Bonkler">
+   <svg viewBox="0 0 800 664" aria-hidden="true">
+    <defs><pattern id="hz" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)"><path fill="#ffcc17" d="M0 0h56v56H0Z"/><path fill="#1d1812" d="M0 0h28v56H0Z"/></pattern><clipPath id="kw"><path d="M130 170H670V470H130Z"/></clipPath></defs>
+    <!--
+⠀  ⠀⣠⠶⠾⠟⠃⠀⠀⠀⠀⠀⠀⠈⠙⠳⣆
+    ⣤ ⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⢠ ⣶⣶
+⠘⠁ ⢶⢾⣯⣍⡁⠀⠀⠀⠀  ⢰ ⣨⣿⢸⠄
+⣠⢾ ⣾⣿⣿⣷⠀⠀⠀⠀     ⢠ ⣿⡿⡎
+⠃⢹ ⢿⣿⡟⣹⠀⠀⠀     ⠀⠘ ⣉⣑⠁
+  ⠀⠙ ⣤⠔⠋
+
+-->
+    <ellipse cx="400" cy="612" rx="440" ry="42" fill="#2f7061" class="shade"/>
+    <path d="M40 110 4 84V604L40 580Z" fill="#c99a00"/><path d="M760 110 796 84V604L760 580Z" fill="#c99a00"/>
+    <path d="M40 110H760V580H40Z" fill="#6fb2ea"/>
+    <g clip-path="url(#kw)"><path d="M130 170H670V340H130Z" fill="#8fc8f4"/><path d="M130 262h46v-16h70v14h84v-18h92v16h76v-14h88v18h84V340H130Z" fill="#58a83f"/><path d="M130 296H670V404H130Z" fill="#83868f"/><g fill="#6d7079"><path d="M130 296h62v26h-62zM236 296h70v26h-70zM352 296h58v26h-58zM462 296h74v26h-74zM590 296h80v26h-80zM166 326h72v26h-72zM290 326h60v26h-60zM404 326h76v26h-76zM530 326h64v26h-64zM130 356h50v24h-50zM230 356h72v24h-72zM350 356h66v24h-66zM470 356h58v24h-58zM580 356h72v24h-72z"/></g><path d="M130 398H670V470H130Z" fill="#4fae38"/></g>
+    <path d="M40 110 130 170V470L40 580Z" fill="#4c93cf"/><path d="M760 110 670 170V470L760 580Z" fill="#5aa1dc"/><path d="M40 110H760L670 170H130Z" fill="#3c7fb8"/>
+    <path d="M130 470H670L760 580H40Z" fill="#46a22f"/><ellipse cx="400" cy="532" rx="270" ry="36" fill="#58b93f"/>
+    <path d="M40 110H760V580H40Z" fill="none" stroke="#1d1812" stroke-width="15" stroke-linejoin="round"/><path d="M40 110H760V580H40Z" fill="none" stroke="#ffcc17" stroke-width="8" stroke-linejoin="round"/>
+    <g class="lid"><path d="M36 106H764L794 14H6Z" fill="url(#hz)"/><path d="M6 14H794L791 23H9Z" fill="#ffe27a"/><path d="m232 20 338-10 5 92-346 8Z" fill="#ffcc17" stroke="#1d1812" stroke-width="7"/><text x="402" y="87" text-anchor="middle" transform="rotate(-1.700 402 60)" font-family="Impact,Haettenschweiler,Arial Narrow Bold,Roboto Condensed,sans-serif" font-size="78" letter-spacing="2" fill="#1d1812">BONKBOX</text></g>
+    <g class="shut"><path d="M36 106H764V584H36Z" fill="#ffcc17"/><path d="M36 106H764V150H36ZM36 540H764V584H36Z" fill="url(#hz)"/><g fill="none" stroke="#1d1812" stroke-width="26" stroke-linecap="square"><path d="m210 250 120 56M590 250l-120 56M270 440H530"/></g><path d="M300 440v34h40v-34M460 440v34h40v-34" fill="#fff" stroke="#1d1812" stroke-width="8"/></g>
+    <g class="lip"><path d="M36 584H764L798 656H2Z" fill="#ffcc17"/><path d="M2 656H798V664H2Z" fill="#c99a00"/><path d="M262 595H538V646H262Z" fill="#1d1812"/><text x="400" y="632" text-anchor="middle" font-family="Impact,Haettenschweiler,Arial Narrow Bold,Roboto Condensed,sans-serif" font-size="33" letter-spacing="1" fill="#ffcc17">BUILD A BONKLER</text></g>
+   </svg></button>
+  <svg id="wire" aria-hidden="true"><path fill="none" stroke="#fffaf0" stroke-width="3" stroke-linecap="round"/><g></g><g></g></svg>
+ </div>
+</div>
+<div id="in" role="status"><b></b></div>
+<script>{
+const M={"girls_phone": {"w": 194, "h": 524, "n": 34, "c": 8, "r": 5, "s": 2.88}, "girls_wave": {"w": 293, "h": 491, "n": 40, "c": 8, "r": 5, "s": 4.92}, "girls_dance": {"w": 329, "h": 463, "n": 14, "c": 8, "r": 2, "s": 1.21}, "girls_sleepy": {"w": 254, "h": 425, "n": 12, "c": 8, "r": 2, "s": 0.79}, "boys_phone": {"w": 177, "h": 436, "n": 34, "c": 8, "r": 5, "s": 2.88}, "boys_wave": {"w": 202, "h": 449, "n": 40, "c": 8, "r": 5, "s": 4.92}, "boys_dance": {"w": 179, "h": 413, "n": 40, "c": 8, "r": 5, "s": 3.96}, "boys_nod": {"w": 173, "h": 430, "n": 29, "c": 8, "r": 4, "s": 2.46}, "bonk_stand": {"w": 308, "h": 470, "n": 40, "c": 8, "r": 5, "s": 5.03}, "bonk_big": {"w": 406, "h": 560, "n": 40, "c": 8, "r": 5, "s": 4.03}, "bonk_roar": {"w": 363, "h": 470, "n": 40, "c": 8, "r": 5, "s": 4.37}},P={"bonk_big": "pictures/bonk_big.webp", "bonk_roar": "pictures/bonk_roar.webp", "bonk_stand": "pictures/bonk_stand.webp", "boys_dance": "pictures/boys_dance.webp", "boys_nod": "pictures/boys_nod.webp", "boys_phone": "pictures/boys_phone.webp", "boys_wave": "pictures/boys_wave.webp", "girls_dance": "pictures/girls_dance.webp", "girls_phone": "pictures/girls_phone.webp", "girls_sleepy": "pictures/girls_sleepy.webp", "girls_wave": "pictures/girls_wave.webp"},$=s=>document.querySelector(s),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// name, middle across the box, feet down the box, height (all in % of the box)
+const HOMES={girls:[['sleepy',20,82,50],['dance',39,86,53],['wave',60,85,56],['phone',81,86.5,60]],boys:[['phone',20,86.5,55],['wave',41,84.5,55],['nod',61,82.5,51],['dance',80,86,53]],bonk:[['stand',20,84,57],['roar',81,85,57],['big',50,87,68]]};
+const dolls=[],phones={};
+for(const[h,l]of Object.entries(HOMES))for(const[n,x,y,t]of l){const k=h+'_'+n,m=M[k],d=document.createElement('div');d.className='doll';d.style.cssText=`left:${x}%;top:${y-t}%;height:${t}%;aspect-ratio:${m.w}/${m.h};background-image:url(${P[k]});background-size:${m.c*100}% ${m.r*100}%`;$('#'+h).append(d);dolls.push([d,m]);if(n=='phone'||n=='big'){phones[h]=d;const s=document.createElement('div');s.className='say';s.style.cssText=`left:${x}%;top:${y-t-1.5}%`;$('#'+h).append(s);phones[h+'say']=s}}
+let last=-1;
+const step=t=>{const f=Math.floor(t/83);if(f!=last&&!document.body.classList.contains('there')){last=f;for(const[d,m]of dolls){const i=f%m.n;d.style.backgroundPosition=`${i%m.c/(m.c-1)*100}% ${Math.floor(i/m.c)/Math.max(1,m.r-1)*100}%`}}if(!still)requestAnimationFrame(step)};
+step(0);
+// two tin cans and the string between them
+const HAND={girls:[.70,.55,1],boys:[.24,.44,-1]};
+const wire=()=>{const w=$('#wire'),r=$('#street').getBoundingClientRect(),z=$('#girls').offsetWidth/800,q=[...w.children],a=[];['girls','boys'].forEach((h,i)=>{const[x,y,s]=HAND[h],b=phones[h].getBoundingClientRect(),X=b.left-r.left+x*b.width,Y=b.top-r.top+y*b.height;a.push([X+s*14*z,Y]);q[i+1].setAttribute('transform',`translate(${X} ${Y}) scale(${1.25*z*s} ${1.25*z})`);q[i+1].innerHTML='<path d="M-14-17H12V17H-14Z" fill="#c8ced4"/><path d="M-14-17H12V-9H-14Z" fill="#e9edf0"/><path d="M-6-17V17M2-17V17" stroke="#98a2ab" stroke-width="3"/><path d="M12-19h4V19h-4Z" fill="#7d8890"/>'});
+ const[p,o]=a,tall=o[1]-p[1]>r.height*.25,mx=(p[0]+o[0])/2,my=(p[1]+o[1])/2;q[0].setAttribute('d',tall?(()=>{const e=$('#girls').getBoundingClientRect(),R=e.right-r.left-12*z,L=e.left-r.left+12*z,c=60*z,y=e.bottom-r.top;return`M${p}Q${R} ${p[1]} ${R} ${p[1]+c*2}V${y-c}Q${R} ${y} ${R-c} ${y}H${L+c}Q${L} ${y} ${L} ${y+c}V${o[1]-c*2}Q${L} ${o[1]} ${o}`})():`M${p}Q${mx} ${my+90*z} ${o}`)};
+wire();addEventListener('resize',wire);
+// what they say to each other
+const TALK=[['girls','what are you wearing'],['boys','everything'],['girls','come over'],['boys','it is the next box'],['bonk','BONK'],['girls','who moved in?'],['boys','he is on the lease'],['girls','bring the cheese hat'],['boys','he sleeps in it'],['bonk','bonk.']];
+let turn=0;const talk=()=>{const[h,t]=TALK[turn++%TALK.length];for(const k of['girls','boys','bonk'])phones[k+'say'].classList.toggle('on',k==h);phones[h+'say'].textContent=t};talk();if(!still)setInterval(()=>document.body.className||talk(),3200);
+// going in and coming back out. Each box opens its own page
+const GAMES={"girls": "post/play.html#all", "boys": "post/brobox/play.html#all", "bonk": "post/bonkbox/play.html#all"},WAIT={girls:'Opening the toybox',boys:'Kicking the box open',bonk:'Bolting him together'},body=document.body,street=$('#street');
+const near=h=>{const r=street.getBoundingClientRect(),b=$('#'+h).getBoundingClientRect();street.style.transformOrigin=`${b.left+b.width/2-r.left}px ${b.top+b.height*.55-r.top}px`;street.style.transform=`translate(${innerWidth/2-b.left-b.width/2}px,${innerHeight/2-b.top-b.height*.55}px) scale(3)`;$('#in b').textContent=WAIT[h]};
+const out=h=>{body.classList.remove('there','go');street.style.transform='';setTimeout(()=>{body.className='';wire()},still?0:750)};
+for(const h of['girls','boys','bonk'])$('#'+h).onclick=()=>{if(body.className)return;near(h);body.className=h+' go';setTimeout(()=>{body.classList.add('there');setTimeout(()=>location.href=GAMES[h],still?0:300)},still?0:620)};
+addEventListener('pageshow',e=>{if(e.persisted&&body.classList.contains('there'))out(body.classList[0])});
+const home=location.hash.slice(1);
+if(GAMES[home]){history.replaceState(null,'',location.pathname);$('#in b').textContent='';near(home);$('#in b').textContent='';body.className=home+' go there now';requestAnimationFrame(()=>requestAnimationFrame(()=>{body.classList.remove('now');out(home)}))}
+// the opening: two shut boxes drop in, their fronts flop open, everybody pops up. A click skips it
+else if(!still){
+ body.className='opening';const all=[],go=(e,k,o)=>{const a=e.animate(k,{fill:'backwards',...o});all.push(a);return a},drop=-innerHeight;
+ ['girls','boys','bonk'].forEach((h,i)=>{const b=$('#'+h),t=150+i*420,o=t+1050-i*170,q=s=>b.querySelector(s),shut=q('.shut');b.style.transformOrigin='50% 92%';
+  go(b,[{transform:`translateY(${drop}px) rotate(${i?7:-7}deg)`,easing:'cubic-bezier(.5,0,.9,.6)'},{transform:'none',offset:.42,easing:'ease-out'},{transform:'scale(1.09,.86)',offset:.52,easing:'ease-out'},{transform:`translateY(-9%) scale(.97,1.04) rotate(${i?-2:2}deg)`,offset:.7,easing:'ease-in'},{transform:'scale(1.04,.95)',offset:.87},{transform:'none'}],{duration:900,delay:t});
+  go(q('.shade'),[{opacity:0},{opacity:0,offset:.8},{opacity:1}],{duration:380,delay:t});
+  go(shut,[{visibility:'visible',transform:'none'},{visibility:'visible',transform:'none',easing:'cubic-bezier(.6,0,1,.7)'},{visibility:'visible',transform:'scaleY(0)'}].map((k,n)=>({...k,offset:[0,o/(o+260),1][n]})),{duration:o+260});
+  go(q('.lip'),[{transform:'scaleY(0)'},{transform:'scaleY(1.25)',offset:.45},{transform:'scaleY(.9)',offset:.75},{transform:'none'}],{duration:380,delay:o+260});
+  go(q('.lid'),[{transform:'scaleY(0)'},{transform:'scaleY(1.35)',offset:.5},{transform:'scaleY(.92)',offset:.78},{transform:'none'}],{duration:480,delay:o});
+  b.querySelectorAll('.doll').forEach((d,n)=>{d.style.transformOrigin='50% 100%';go(d,[{transform:'translate(-50%,18%) scale(.6,0)',opacity:0},{transform:'translate(-50%,-14%) scale(.92,1.14)',opacity:1,offset:.5,easing:'ease-in'},{transform:'translate(-50%,0) scale(1.08,.9)',offset:.78},{transform:'translate(-50%,0)'}],{duration:520,delay:o+230+n*110})})});
+ ['girls','boys'].forEach((h,i)=>go($('#'+h+'>svg'),[{transform:'none',easing:'cubic-bezier(.2,.6,.4,1)'},{transform:`translateY(-4.5%) rotate(${i?-1.2:-.7}deg)`,offset:.42,easing:'ease-in'},{transform:'scale(1.02,.975)',offset:.8},{transform:'none'}],{duration:360,delay:1368+(1-i)*40}));
+ document.querySelectorAll('h1 span').forEach((l,n)=>go(l,[{transform:`translateY(-60vh) rotate(${n%2?14:-14}deg)`,easing:'cubic-bezier(.5,0,.9,.6)'},{transform:'none',offset:.55},{transform:'translateY(-14%) rotate(3deg)',offset:.75},{transform:'none'}],{duration:620,delay:2250+n*65}));
+ go($('header p'),[{opacity:0},{opacity:1}],{duration:300,delay:3250});go($('#wire'),[{opacity:0},{opacity:1}],{duration:300,delay:3250});
+ const skip=()=>all.forEach(a=>a.finish());addEventListener('pointerdown',skip,{once:true});addEventListener('keydown',skip,{once:true});
+ Promise.allSettled(all.map(a=>a.finished)).then(()=>{if(body.className=='opening')body.className='';wire()})}
+}</script></body></html>
