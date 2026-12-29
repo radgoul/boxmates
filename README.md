@@ -8,7 +8,7 @@ Three toy boxes that live on one street. Dress up a 3D doll or build a Bonkler, 
 
 **All the boxes together:** https://radgoul.github.io/boxmates/
 
-**Without internet:** get `Boxmates-2.0-for-computer.zip` from Releases, unzip it and double-click `Boxmates.html`. Each box is there on its own too.
+**Without internet:** get `Boxmates-2.1-for-computer.zip` from Releases, unzip it and double-click `Boxmates.html`. Each box is there on its own too.
 
 **Slow computer or phone?** Open one box by itself with the links above. The website loads clothes only when you wear them, so it is lighter than the downloads.
 
