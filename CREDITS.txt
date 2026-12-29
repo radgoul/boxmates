@@ -1,6 +1,6 @@
 CREDITS FOR THE SIX REAL BAND SHIRTS
 
-These six shirts are not under the Viral Public License. Everything else in the game is.
+These six shirts are not under the Viral Public License. Everything else in Toybox Closet and BROBOX is. BONKBOX has its own part below.
 
 King Gizzard & the Lizard Wizard, Polygondwanaland, cover art by Jason Galea.
 https://kinggizzardandthelizardwizard.com/bootlegger
@@ -8,3 +8,208 @@ https://kinggizzardandthelizardwizard.com/bootlegger
 David Bowie, Blackstar, artwork by Barnbrook, CC BY-NC-SA 4.0, changed: recoloured, cropped and put on a shirt.
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 The Blackstar shirts may not be used for anything that makes money.
+
+
+BONKBOX
+Our own parts are under the Viral Public License like the rest. The everyday things in it are not: they keep the license named beside them (CC BY 4.0), so their makers must stay named.
+
+The Bonkler, his moves and the dolls come from the makers of Boxmates.
+
+The everyday things are shared by their makers under Creative Commons Attribution 4.0:
+https://creativecommons.org/licenses/by/4.0/
+Changed: made smaller, with smaller pictures. If you share something made with them, name the makers.
+
+Toaster: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Black toaster: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Traffic cone: Wolf (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/c43287d13c5645ed8889d85ea61197ef
+Microwave: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Kettle: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Spy camera: XiangjinZhang (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/a81e0115c9b84847a9e9ae35cfc3fbfa
+Fancy lamp: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+TV cabinet: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Alarm clock: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
+  https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+Mantel clock: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
+  https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+Green rice cooker: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Red rice cooker: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Dollhouse: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Bronze lion: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Bronze frog: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Jade pixiu: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Succulent: marso by M-XR, CC BY 4.0
+  https://huggingface.co/datasets/M-XR/marso-simready
+Washing machine: SimReady Assets by ForgeCAD, CC BY 4.0
+  https://huggingface.co/datasets/ForgeCAD/simready-assets
+Paint can: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Toilet: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Milk carton: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Robot vacuum: SimReady Manipulation Assets by Rigyd, CC BY 4.0
+  https://huggingface.co/datasets/rigyd/simready-manipulation-assets
+Bread box: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Watering can: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Chocolate fountain: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
+  https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+Manhole cover: sedb (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/ce69ecea992e4b1f83daac030427213b
+Charcoal stove: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Vending machine: filadog (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/4768555100004c75b5167d1aa02c683b
+Phone booth: rus.zam56 (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/66ab8d583ca24a0fa20f6096f66396b9
+Yellow bin: Asset by Physicl (physicl.ai), CC BY 4.0
+  https://huggingface.co/datasets/physicl/simready-assets
+Kitchen bin: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Steel bin: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Oil drum: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Blue drum: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Jerrycan: SimReady Assets by NdotLight, CC BY 4.0
+  https://huggingface.co/datasets/NdotLight/SimReady_Assets
+River Breeze can: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Corn can: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Fridge: SimReady Assets by ForgeCAD, CC BY 4.0
+  https://huggingface.co/datasets/ForgeCAD/simready-assets
+Dumpster: Zeneric (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/16ec0aa9e5a548fa849a622c11f35755
+Tool chest: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Lockers: Asset by Physicl (physicl.ai), CC BY 4.0
+  https://huggingface.co/datasets/physicl/simready-assets
+Water tank: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Couch: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Drawers: SimReady Assets by ForgeCAD, CC BY 4.0
+  https://huggingface.co/datasets/ForgeCAD/simready-assets
+Newspaper stand: heymrwho (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/dabb692d1e5a41c09027827ee72251c3
+Power generator: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Suitcase: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Wheelie bin: SimReady Assets by ForgeCAD, CC BY 4.0
+  https://huggingface.co/datasets/ForgeCAD/simready-assets
+Hot water bottle: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Laundry soap: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Trash bag: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Treasure chest: marso by M-XR, CC BY 4.0
+  https://huggingface.co/datasets/M-XR/marso-simready
+Glass jar: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Old oil can: marso by M-XR, CC BY 4.0
+  https://huggingface.co/datasets/M-XR/marso-simready
+Stop sign: caveScholar (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/adca408fc3684648bc21b8deb3fe62dd
+Guitar: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Fan: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Warning light: SimReady Assets by NdotLight, CC BY 4.0
+  https://huggingface.co/datasets/NdotLight/SimReady_Assets
+Parking meter: Archer Sterling (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/a1932b57521c4aa1b0148d1e6ad6b7aa
+Toy truck: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Hot sauce: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Broom: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Fly swatter: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Street lamp: dasmodal (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/56f6dcb3865144cd84e049ca6a736fae
+No entry sign: François Espagnet (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/b3fe7a97e1a241d6b77496a9efda65c8
+Wheelbarrow: SimReady Assets by NdotLight, CC BY 4.0
+  https://huggingface.co/datasets/NdotLight/SimReady_Assets
+Scooter: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Wooden spoon: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
+  https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+Rain boot: SimReady Assets by Allsides, CC BY 4.0
+  https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects
+Red high heel: marso by M-XR, CC BY 4.0
+  https://huggingface.co/datasets/M-XR/marso-simready
+Toothbrush: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Tin bucket: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Stick vacuum: SimReady Manipulation Assets by Rigyd, CC BY 4.0
+  https://huggingface.co/datasets/rigyd/simready-manipulation-assets
+Folding chair: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Violin case: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Wooden dummy: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Desk lamp: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Cowboy hat: SimReady Assets by Allsides, CC BY 4.0
+  https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects
+House plant: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
+  https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+Orchid: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Rock: SimReady Assets by Allsides, CC BY 4.0
+  https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects
+Candlestick: Asset by Physicl (physicl.ai), CC BY 4.0
+  https://huggingface.co/datasets/physicl/simready-assets
+Clay planter: marso by M-XR, CC BY 4.0
+  https://huggingface.co/datasets/M-XR/marso-simready
+Persimmon: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Mousetrap: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Wet floor sign: PersianTiger (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4.0
+  https://sketchfab.com/3d-models/de34d408c50648c19e7328288d1fd0e2
+Road barrier: SimReady Assets by NdotLight, CC BY 4.0
+  https://huggingface.co/datasets/NdotLight/SimReady_Assets
+Lily: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
+  https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+Pink basket: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
+Sleepy figurine: SimReady Assets by Allsides, CC BY 4.0
+  https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects
+Wall phone: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Letter K: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
+  https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+Old wall clock: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Wooden pallet: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Doormat: SimReady Assets by NVIDIA, CC BY 4.0
+  https://huggingface.co/datasets/nvidia/simready-assets
+Cutting board: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
+  https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+
+three.js, MIT licence, https://threejs.org

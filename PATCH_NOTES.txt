@@ -1,3 +1,90 @@
+BOXMATES 2.0: SOMEBODY BIG MOVED IN
+
+Somebody big moved in: BONKBOX
+- A third box on the street. It is yellow and it is not cardboard. In this one you build a Bonkler
+- Swap his head, body, weapon, shield, arms and legs and face, and put something on top. Anything can be a head
+- Weapons go in his right hand and shields in his left, and he really holds them
+- Every Bonkler gets a pilot: one of the dolls, or your own doll file. Beside him, on his head or in the cockpit
+- Surprise me, Undo, photos, painted places and six moves
+- Save your Bonkler as a 3D model with all his moves
+- When his box lands, the other two hop
+
+Two ways to play
+- All three boxes together, on the website or as one download
+- One box at a time: every box has its own link and its own download, for slow computers
+
+New
+- 24 original moves made for the dolls: Bunny hop, Penguin, Star jump, Tantrum, High kicks, Blow a kiss and more
+- Three dance routines: party, silly and show off
+- 88 more moves: peekaboo, hair flip, facepalm, catwalk, model poses, hip hop, house, popping, salsa, tap dance, ballet, a tightrope walk and lots more
+- New tabs: Posing for the girls, Street for the boys, and Stand around with 12 moods of just standing there
+- Dances follow the beat of the music when it is on
+- Faces join in: they laugh, wink, sulk or grump along with the move
+- New outfit: same doll, new clothes. It keeps the hair, face, skin and tattoos. Surprise me and the locks work as before
+- Over 200 new pieces for the girls and 140 for the boys: a red bunny hood, a heart cape coat, a teddy backpack, an octopus hat, a clear raincoat, big suits, track sets and lots more
+- Twelve plaid dresses for the girls: forest layers, babydolls with lace, antique laced dresses and pink city dresses
+- Nine little worlds with 36 of those pieces: Ballet class, Ski trip, Roller rink, Pony club, Flower market, Away day, Rowing team, Sunday rock and Gone fishing. Quad skates, a sheepskin trapper hat, a basket of tulips, tall riding boots, a hat full of fishing flies
+- Twelve new outfit themes for Surprise me: those nine, plus Plaid dresses, Frills and bunnies, and Golden light
+- Four new hairstyles for the girls: Over one eye, Square ribbon tails, Long fade tails and Sea foam waves
+- Add a move: put your own animation files on the dolls (.fbx, .glb, .vrma or .bvh). Rename them, change the speed and save them with your doll. Moves, My moves
+- Little sounds: clothes swish, shoes tap, hats pop. Very quiet, and you can turn them off in Settings (Little sounds)
+- Taking a photo clicks and shows a small print of it
+- Drip score: take a photo or save your doll and a paper tag tells you how good the outfit is. The game won't say why. You are reading the only place that does >:3
+
+Better
+- Caps sit lower and have a better shape in both boxes, and black and white clothes are really black and white now
+- Every move is bouncier: dolls squash when they land and stretch when they jump
+- Smoother moves: softer starts and stops, clean loops, and gentler changes from one move to the next
+- About 80 of the old moves made again by hand, with bigger poses that suit a big head and short arms: Stand, Wave, Dance, Walk, the runs, jumps, kicks and more
+- Jumps land, and moves that end low stand up again
+- 33 moves that were hard to read are gone from the list
+- Charleston, Jumping jacks, Sneak, Tightrope and Dizzy are made new
+- Changing moves flows on from where the doll is, even when you click fast
+- Surprise me and New outfit crouch for a moment before the new look pops up. Tap fast and it stays instant
+- Bounces fit what you did: small for a color, bigger for one piece, biggest for a whole new look
+- Getting dizzy has a wobbly sound, and a tap pops the doll out of it
+- Every skirt now has loose shorts under it: rainbow tutu, studded kilt, cloud petticoat and pleat column had none
+
+
+
+HOW THE DRIP SCORE WORKS
+In honor of the drip score on real Miladys. Every outfit gets 12 to 67 points. It works the same in both boxes.
+
+Ranks
+S+  57 and up (fewer than 1 in 100 Surprise me outfits)
+S   50 to 56
+A   43 to 49
+B   35 to 42
+C   27 to 34
+D   26 and under
+
+Where the points come from (everybody starts with 12)
+- The pieces, up to 18. Every piece has a hidden grade from 1 (a plain tee) to 5 (a cage gown, the lobster suit). Big pieces count more: dress 9, top 5, hat 5, bottoms 4, headband or horns 4, shoes 3, then necklace, bag and glasses 2 each, and earrings, face extras and face paint 1 each
+- One theme, up to 15. Wear 2, 3, 4 or 5 pieces from the same theme for 35, 65, 85 or 100 percent
+- Not every theme can give 15:
+    15: Milady, cult, Remco, lolita, magical girl, haute couture, gala, decora, FRUiTS, Harajuku alley, punk, goth, drip, biker gangs, hikki, chrome Y2K, new year, plaid dresses
+    9: everyday and joke themes, such as office, jobs, formal wear, plain realistic clothes, band tees, truckers, army, cheese, breakfast and big silly
+    12: all the others
+- Your hat or headband goes with your top or dress: 5
+- One core: 4 or more pieces, most of them Lolita, Harajuku, Gyaru, Hypebeast or Prep: 4
+- Colors: one color plus black, white or grey 8, only black, white and grey 5, two colors 5, three 2, four or more 0
+- Made yours, up to 4: repaint clothes 1, dye the hair 1, a tattoo 1, pick both eyes and mouth 1, your own picture on a shirt or cap 2
+- The twist: 3 or more pieces from one theme plus 1 or 2 good ones from somewhere else: 4
+
+What costs points
+- Straight off the hanger: a ready-made outfit with nothing added, minus 7. Add something!
+- Piling it on: every small thing after the fourth, minus 3
+- Too many stars: every grade 5 piece after the second, minus 3
+- No shoes, minus 3
+
+Secrets (only the best one counts)
+- So plain it is a style, 12: four to six pieces, all plain, all black, white or grey
+- Sixty seven, 7: the 67 tee with the 67 chain
+- In the cult, 6: three cult pieces
+- Never going out, 5: three things to sleep in
+- Neighbors, 4: a girl in a Remilio or Radbro shirt, or a boy in a Milady shirt
+
+
 BOXMATES 1.0: NEW NEIGHBOURS
 
 ⠀  ⠀⣠⠶⠾⠟⠃⠀⠀⠀⠀⠀⠀⠈⠙⠳⣆
