@@ -1,6 +1,7 @@
 CREDITS FOR THE SIX REAL BAND SHIRTS
 
-These six shirts are not under the Viral Public License. Everything else in Toybox Closet and BROBOX is. BONKBOX has its own part below.
+These six shirts are under neither of our licences. Everything else of ours in Toybox Closet and BROBOX comes under both, pick one: the Viral Public License (LICENSE.txt) or the Goulicense (GOULICENSE.txt).
+three.js inside is under the MIT License, https://threejs.org
 
 King Gizzard & the Lizard Wizard, Polygondwanaland, cover art by Jason Galea.
 https://kinggizzardandthelizardwizard.com/bootlegger
@@ -9,9 +10,8 @@ David Bowie, Blackstar, artwork by Barnbrook, CC BY-NC-SA 4.0, changed: recolour
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 The Blackstar shirts may not be used for anything that makes money.
 
-
 BONKBOX
-Our own parts are under the Viral Public License like the rest. The everyday things in it are not: they keep the license named beside them (CC BY 4.0), so their makers must stay named.
+Our own parts come under the same two licences as the rest, pick one. The everyday things in it are not covered: they keep the license named beside them (CC BY 4.0), so their makers must stay named.
 
 The Bonkler, his moves and the dolls come from the makers of Boxmates.
 
@@ -131,6 +131,8 @@ Parking meter: Archer Sterling (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4
   https://sketchfab.com/3d-models/a1932b57521c4aa1b0148d1e6ad6b7aa
 Toy truck: projectsim SimReady Assets by Kaedim, CC BY 4.0
   https://huggingface.co/datasets/projectsim/simready-assets
+Hot sauce: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
 Broom: SimReady Assets by NVIDIA, CC BY 4.0
   https://huggingface.co/datasets/nvidia/simready-assets
 Fly swatter: projectsim SimReady Assets by Kaedim, CC BY 4.0
@@ -185,5 +187,9 @@ Doormat: SimReady Assets by NVIDIA, CC BY 4.0
   https://huggingface.co/datasets/nvidia/simready-assets
 Cutting board: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
   https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+
+Made for BONKBOX:
+
+
 
 three.js, MIT licence, https://threejs.org

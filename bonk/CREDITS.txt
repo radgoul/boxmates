@@ -118,6 +118,8 @@ Parking meter: Archer Sterling (Sketchfab), via UrbanVerse by UCLA VAIL, CC BY 4
   https://sketchfab.com/3d-models/a1932b57521c4aa1b0148d1e6ad6b7aa
 Toy truck: projectsim SimReady Assets by Kaedim, CC BY 4.0
   https://huggingface.co/datasets/projectsim/simready-assets
+Hot sauce: projectsim SimReady Assets by Kaedim, CC BY 4.0
+  https://huggingface.co/datasets/projectsim/simready-assets
 Broom: SimReady Assets by NVIDIA, CC BY 4.0
   https://huggingface.co/datasets/nvidia/simready-assets
 Fly swatter: projectsim SimReady Assets by Kaedim, CC BY 4.0
@@ -172,5 +174,9 @@ Doormat: SimReady Assets by NVIDIA, CC BY 4.0
   https://huggingface.co/datasets/nvidia/simready-assets
 Cutting board: Palatial Platforms - Palatial NV Asset Library, CC BY 4.0
   https://huggingface.co/datasets/PalatialSim/palatial-nv-asset-library
+
+Made for BONKBOX:
+
+
 
 three.js, MIT licence, https://threejs.org

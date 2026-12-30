@@ -1,8 +1,3 @@
-BROBOX is under the Viral Public License below, except the real band shirts and three.js.
-- King Gizzard shirts: King Gizzard & the Lizard Wizard, Polygondwanaland, cover art by Jason Galea.
-- Blackstar shirts: David Bowie, Blackstar, artwork by Barnbrook, CC BY-NC-SA 4.0 (creativecommons.org/licenses/by-nc-sa/4.0), changed. The shirt pictures have the same licence. Not for anything that makes money.
-- three.js: MIT License, see v/LICENSE.txt.
-
 VIRAL PUBLIC LICENSE
 Copyleft (ɔ) All Rights Reversed
 

@@ -1,3 +1,33 @@
+BOXMATES 3.0: BIG SPENDERS
+
+Toybox Closet and BROBOX
+- 195 new pieces for the girls and 112 for the boys: designer looks, evening wear, a big pile of streetwear and a few things that should not be hats
+- 13 new hairstyles for the girls and 3 for the boys
+- 66 whole new outfits for Surprise me, in four new themes. 30 of them fit the boys
+- Five long coats made again, so legs stay inside when they kick and dance: lilac cardigan coat, draped black coat, clear raincoat, duffle coat and camel coat
+- 15 pairs of trousers no longer stretch like gum in a high kick
+- Winks and closed eyes look right: no square around the eye, and blush and mud stay on top
+
+BONKBOX
+- Music: four songs of toy-sized heavy metal with anvils, pipes and a music box. It steps back when he bonks
+- Over 70 heads, bodies, weapons and shields built again as real objects instead of flat shapes. Same names, so your old Bonklers still load
+- Miladys got into everything: Milady cards, a mix tape, a vending machine, a record player and more
+- Bodies keep their own shape, and you can see his neck, waist and shoulder axles run into them. 14 bodies that were taken out are back
+- He holds his things better, and his shield arm stands out of the way
+- New pilots, and every small friend is made again. They get proper moves too
+- The pilot can stand beside him, or on his head, shoulder, body, weapon or shield
+- Saving gives you just the Bonkler. The pilot is a save of its own, with skeleton and moves
+
+All three boxes
+- The street has its own song: the girls start, the boys join in, then the Bonkler. Music is on at half volume from your first tap in every box now. Turn it off on the street and it is off in every box
+- Trait list: copy your doll or Bonkler as a short text and send it to a friend, who pastes it into the same box and has the same one. For the dolls it is with your saved looks, for the Bonkler under Save
+- Copy code: one line with your whole look in it. Paste it in the same box, or put it behind a link and the box opens with your doll on
+- Make sprite sheet: turn your doll, Bonkler or pilot into a walking pixel character for a 2D game. 16 to 256 pixels, up to 64 directions, any moves you like. It is with the save buttons
+- For game makers: a folder with 14 ready pixel characters, a small example game and a guide (for_your_game). A web page can also ask Toybox Closet or BROBOX for a sheet by itself
+- Two licences now, and you pick one. The Viral Public License: what you make with it stays free too. Or the new Goulicense: do whatever the fuck you want
+- The code and pieces to build Toybox Closet, BROBOX and BONKBOX yourself are in Boxmates-3.0-source.zip
+
+
 BOXMATES 2.1: HANDS ON
 
 BONKBOX
