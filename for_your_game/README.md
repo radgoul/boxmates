@@ -18,7 +18,7 @@ Want a 3D model instead? Save files also has .glb and .vrm, with skeleton and mo
 
 ## Change things
 
-| I want to change | Easiest | In the source (`Boxmates-3.0-source.zip`) |
+| I want to change | Easiest | In the source (`Boxmates-3.1-source.zip`) |
 |---|---|---|
 | Clothes, hair, colors, skin | in the box, then make a new sheet | |
 | Frame size, directions, outline | in Make sprite sheet | `moves/sprites/ui.js` for the choices, `moves/sprites/sprites.js` for the drawing |

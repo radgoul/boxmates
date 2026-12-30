@@ -1,3 +1,11 @@
+BOXMATES 3.1: HOTFIXES
+
+- Other boxes: the dark button in the top right corner takes you to the street or straight to another box. Your doll or Bonkler stays as you left it, and the music fades out on the way. The downloads of a single box have it too, there it opens the website
+- BONKBOX: pilots can no longer ride on his body. If yours did, he sits on the shoulder now
+- BONKBOX: Evil grin, Yelling and Shocked are gone, too many of the same evil face. A Bonkler who had one looks Evil now. Smug stays
+- BROBOX: new hair called Radbro. Like the brown mop, greyer and longer, with near-black sides down to the ears. Dye it and the sides stay darker
+
+
 BOXMATES 3.0: BIG SPENDERS
 
 Toybox Closet and BROBOX

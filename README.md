@@ -8,7 +8,7 @@ Three toy boxes that live on one street. Dress up a 3D doll or build a Bonkler, 
 
 **All the boxes together:** https://radgoul.github.io/boxmates/
 
-**Without internet:** get `Boxmates-3.0-for-computer.zip` from Releases, unzip it and double-click `Boxmates.html`. Each box is there on its own too.
+**Without internet:** get `Boxmates-3.1-for-computer.zip` from Releases, unzip it and double-click `Boxmates.html`. Each box is there on its own too.
 
 **Slow computer or phone?** Open one box by itself with the links above. The website loads clothes only when you wear them, so it is lighter than the downloads.
 
@@ -20,7 +20,7 @@ Walking pixel characters, an example you can walk around in and a guide: [for_yo
 
 ## Change it, fork it, share it
 
-It's plain web pages, with nothing to install. `index.html` is the front page, `girls/`, `boys/` and `bonk/` are the three games. The code and pieces they are built from are in `Boxmates-3.0-source.zip` under Releases. To try your changes, run `python -m http.server` in this folder and open http://localhost:8000.
+It's plain web pages, with nothing to install. `index.html` is the front page, `girls/`, `boys/` and `bonk/` are the three games. The code and pieces they are built from are in `Boxmates-3.1-source.zip` under Releases. To try your changes, run `python -m http.server` in this folder and open http://localhost:8000.
 
 ## License
 
