@@ -1,3 +1,11 @@
+BOXMATES 3.10: FRESH FITS
+
+- New blinking for the girls and the boys: a real eyelid that closes along the shape of the eye, fast down and slower up, and now and then two in a row. Works with every eye style. Eyes that are always closed stay closed
+- Toybox Closet: 31 new clothes and a new hairstyle, Cocoa bunches. A blue bus dress with a heart bag, a lop-eared bunny, a monkey girl with balloons on her satchel, a winged vest, army surplus and two polo looks
+- BROBOX: 19 of them for the boys: both polo looks, army surplus with leaf camo, the winged vest with dotted wide trousers, glasses and a brown satchel
+- Search for "polo", "surplus", "bunny" or "monkey" to find them, or let Surprise me pick
+
+
 BOXMATES 3.1: HOTFIXES
 
 - Other boxes: the dark button in the top right corner takes you to the street or straight to another box. Your doll or Bonkler stays as you left it, and the music fades out on the way. The downloads of a single box have it too, there it opens the website
